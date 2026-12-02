@@ -1,7 +1,30 @@
 {
-  // Carried over from Cursor
+  // --- Editor -------------------------------------------------------------------
+  "editor.fontSize": 13,
+  "editor.tabSize": 2,
+  "editor.insertSpaces": true,
+  "editor.detectIndentation": false,
+  "files.trimTrailingWhitespace": true,
+  "files.autoSave": "onFocusChange",
+  "files.exclude": {
+    "**/node_modules": true
+  },
+
+  // --- Cursor ruler -------------------------------------------------------------
+  // VS Code has no ruler that follows the cursor column. The closest built-in is
+  // highlighting the indent guide of the block the cursor is in, plus the current line.
+  "editor.guides.indentation": true,
+  "editor.guides.highlightActiveIndentation": "always",
+  "editor.guides.bracketPairs": "active",
+  "editor.renderLineHighlight": "all",
+  "workbench.colorCustomizations": {
+    "editorIndentGuide.activeBackground1": "#888888"
+  },
+
+  // --- Window -------------------------------------------------------------------
   "window.commandCenter": true,
 
+  // --- Devcontainers ------------------------------------------------------------
   // Clone this repo into every devcontainer and run install.sh there,
   // so zsh/git config is the same inside containers as on the host.
   "dotfiles.repository": "git@github.com:kos-zenin/dotfiles.git",
