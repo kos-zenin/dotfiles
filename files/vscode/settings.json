@@ -29,7 +29,7 @@
   // --- Devcontainers ------------------------------------------------------------
   // Clone this repo into every devcontainer and run install.sh there,
   // so zsh/git config is the same inside containers as on the host.
-  "dotfiles.repository": "git@github.com:kos-zenin/dotfiles.git",
+  "dotfiles.repository": "https://github.com/kos-zenin/dotfiles.git",
   "dotfiles.targetPath": "~/dotfiles",
   "dotfiles.installCommand": "install.sh",
 
