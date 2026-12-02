@@ -45,6 +45,7 @@ export BUNDLE_JOBS="$(getconf _NPROCESSORS_ONLN)"
 alias be="bundle exec"
 alias b="bundle"
 alias glg="git lg"
+alias ll="ls -lAh"   # include hidden files (oh-my-zsh default is ls -lh)
 
 # Switch the SSH key loaded in the agent: `ssh-use fonix`, `ssh-use kz`, ...
 # Keys live in ~/sshkeys/<name>/ (copied by hand, never committed). Replaces the old

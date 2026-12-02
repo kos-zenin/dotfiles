@@ -11,8 +11,6 @@ brew "zsh-autosuggestions"
 
 # --- Cloud / service CLIs (could also move into devcontainer features) --------
 brew "awscli"
-brew "stripe/stripe-cli/stripe"
-brew "heroku/brew/heroku"
 brew "hashicorp/tap/terraform"
 brew "act"              # run GitHub Actions locally (uses the container runtime)
 cask "ngrok"
