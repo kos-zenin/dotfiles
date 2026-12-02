@@ -21,8 +21,8 @@ make all
 cat <<'EOF'
 
 Done. Manual steps left (secrets are never in this repo):
-  - copy ~/sshkeys/ over securely, then: ssh-use fonix
-  - aws configure (or copy ~/.aws/), then log in to ECR
+  - copy ~/sshkeys/ over securely, then: ssh-use key
+  - aws configure (or copy ~/.aws/)
   - copy ~/.zsh_history if you want your shell history
   - open OrbStack once so the docker CLI is available
 EOF
