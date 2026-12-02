@@ -22,6 +22,7 @@ cask "orbstack"         # replaces Docker Desktop: lighter, faster mounts, same 
 # cask "docker-desktop" # if you'd rather stay on Docker Desktop
 cask "visual-studio-code"
 cask "iterm2"
+cask "font-martian-mono"
 
 # --- Communication --------------------------------------------------------------
 cask "telegram"

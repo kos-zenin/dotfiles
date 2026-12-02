@@ -29,6 +29,7 @@ link zsh/zshrc     "$HOME/.zshrc"
 link zsh/zprofile  "$HOME/.zprofile"
 link git/gitconfig "$HOME/.gitconfig"
 link git/ignore    "$HOME/.config/git/ignore"
+link gem/gemrc     "$HOME/.gemrc"
 
 [[ "$(uname -s)" == "Darwin" ]] || exit 0
 

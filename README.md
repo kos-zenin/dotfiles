@@ -48,6 +48,7 @@ history in a volume that survives rebuilds. Add the project's language versions,
 | `zsh/zshrc`, `zprofile`  | `~/.zshrc`, `~/.zprofile`                    |
 | `git/gitconfig`          | `~/.gitconfig` (includes `~/.gitconfig.local`) |
 | `git/ignore`             | `~/.config/git/ignore`                       |
+| `gem/gemrc`              | `~/.gemrc` (skip gem documentation)          |
 | `ssh/config`             | `~/.ssh/config` (includes `~/.ssh/config.d/*`) |
 | `vscode/settings.json`   | VS Code user settings                        |
 | `iterm2/`                | iTerm2 "load settings from custom folder"    |

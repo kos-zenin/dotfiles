@@ -1,6 +1,8 @@
 {
   // --- Editor -------------------------------------------------------------------
+  "editor.fontFamily": "'Martian Mono Std Rg', Menlo, monospace",
   "editor.fontSize": 13,
+  "terminal.integrated.fontFamily": "'Martian Mono Std Rg', Menlo, monospace",
   "editor.tabSize": 2,
   "editor.insertSpaces": true,
   "editor.detectIndentation": false,
