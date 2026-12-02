@@ -5,7 +5,12 @@ all: brew omz link vscode macos
 macos:
 	./macos.sh
 
+# Third-party formulae used in the Brewfile must be trusted first (Homebrew 7+).
+# Trust individual formulae rather than whole taps.
+TRUSTED_FORMULAE := hashicorp/tap/terraform
+
 brew:
+	brew trust --formula $(TRUSTED_FORMULAE)
 	brew bundle --file=Brewfile
 
 omz:
