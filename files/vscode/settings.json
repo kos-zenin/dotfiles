@@ -1,0 +1,12 @@
+{
+  // Carried over from Cursor
+  "window.commandCenter": true,
+
+  // Clone this repo into every devcontainer and run install.sh there,
+  // so zsh/git config is the same inside containers as on the host.
+  "dotfiles.repository": "git@github.com:kos-zenin/dotfiles.git",
+  "dotfiles.targetPath": "~/dotfiles",
+  "dotfiles.installCommand": "install.sh",
+
+  "terminal.integrated.defaultProfile.linux": "zsh"
+}

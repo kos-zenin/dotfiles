@@ -1,0 +1,11 @@
+Include config.d/*
+
+# Agent forwarding and legacy ssh-rsa algorithms are not enabled globally. If a host needs
+# them, enable them for that host only in config.d/*. VS Code forwards the agent into
+# devcontainers on its own, so it doesn't need ForwardAgent.
+
+Host *
+  IdentityFile ~/.ssh/id_ed25519
+  AddKeysToAgent yes
+  UseKeychain yes
+  IgnoreUnknown UseKeychain

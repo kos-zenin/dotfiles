@@ -1,0 +1,30 @@
+// Base devcontainer to copy into a project's .devcontainer/ and extend.
+// Shell and git config arrive via the dotfiles settings in VS Code, so they aren't repeated here.
+// Project-specific bits (Ruby/Node versions, databases, apt packages) go on top: for services,
+// switch to "dockerComposeFile" and add Postgres/Redis/etc. there.
+{
+  "name": "base",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+
+  "features": {
+    "ghcr.io/devcontainers/features/common-utils:2": {
+      "installZsh": true,
+      "configureZshAsDefaultShell": true,
+      "installOhMyZsh": true
+    },
+    "ghcr.io/devcontainers-extra/features/mise:1": {},
+    "ghcr.io/devcontainers-extra/features/zsh-plugins:0": {
+      "plugins": "zsh-autosuggestions",
+      "omzPlugins": "https://github.com/zsh-users/zsh-autosuggestions"
+    }
+  },
+
+  // Keep shell history across container rebuilds
+  "mounts": [
+    "source=devcontainer-zsh-history,target=/commandhistory,type=volume"
+  ],
+  "containerEnv": {
+    "HISTFILE": "/commandhistory/.zsh_history"
+  },
+  "postCreateCommand": "sudo chown -R $(id -u):$(id -g) /commandhistory"
+}

@@ -1,0 +1,4 @@
+# Host (UI side) extensions only. Language extensions such as Shopify.ruby-lsp belong in
+# each project's .devcontainer/devcontainer.json (customizations.vscode.extensions),
+# where they're installed inside the container.
+ms-vscode-remote.remote-containers
